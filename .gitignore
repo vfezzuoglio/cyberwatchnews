@@ -1,0 +1,18 @@
+# Environment variables
+BackEnd/.env
+
+# Go
+BackEnd/cyberwatch.exe
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
