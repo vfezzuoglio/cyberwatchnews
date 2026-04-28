@@ -7,6 +7,7 @@ An AI-powered cybersecurity news curator. Fetches and analyzes the latest infose
 - **Backend:** Go
 - **Frontend:** React + Vite
 - **AI:** Anthropic Claude API
+- **Containerization:** Docker & Docker Compose
 
 ## Features
 
@@ -22,26 +23,41 @@ An AI-powered cybersecurity news curator. Fetches and analyzes the latest infose
 
 ## Setup
 
-### Backend
-1. Navigate to the `BackEnd` folder
-2. Create a `.env` file with your Anthropic API key:
+### Docker (Recommended)
+1. Create a `.env` file in the `backend` folder with your Anthropic API key
+2. Run the application:
+```bash
+   docker-compose up --build
+```
+3. Open `http://localhost:5173` for the frontend
+4. Backend API is available at `http://localhost:8080`
+
+### Manual Setup
+
+#### Backend
+1. Navigate to the `backend` folder
+2. Create a `.env` file with your Anthropic API key
 3. Run the server:
 ```bash
    go run main.go
 ```
 
-### Frontend
+#### Frontend
 1. Navigate to the `frontend` folder
 2. Install dependencies:
 ```bash
-   npm install
-```
-3. Start the dev server:
-```bash
-   npm run dev
-```
-
-4. Open `http://localhost:5173`
+   ndocker-compose.yml
+├── backend/
+│   ├── Dockerfile
+│   ├── main.go
+│   ├── go.mod
+│   └── .env
+├── frontend/
+│   ├── Dockerfile
+│   ├── src/
+│   │   └── App.jsx
+│   └── package.json
+└── README.mdtp://localhost:5173`
 
 ## Project Structure
 cyberwatch/

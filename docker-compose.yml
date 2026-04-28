@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./BackEnd
+    ports:
+      - "8080:8080"
+    env_file:
+      - ./BackEnd/.env
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
